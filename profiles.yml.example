@@ -1,0 +1,7 @@
+rtr_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: rtr_analytics.duckdb
+      threads: 4
